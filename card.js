@@ -14,8 +14,11 @@ document.addEventListener('DOMContentLoaded', function () {
       // Update Instagram profile link and name.
     const instagramProfileLink = document.getElementById('instagramProfileLink');
     const instagramProfileNameElement = document.getElementById('instagramProfileName');
-    instagramProfileLink.href = `https://instagram.com/${config.instagramUsername}`;
-    instagramProfileNameElement.textContent = config.instagramProfileName;
+    
+    if(instagramProfileLink && instagramProfileNameElement){
+      instagramProfileLink.href = `https://instagram.com/${config.instagramUsername}`;
+      instagramProfileNameElement.textContent = config.instagramProfileName;
+    }
     
       const spNameWritten = document.querySelector("#spName");
       const fpNameWritten = document.querySelector("#fpName");

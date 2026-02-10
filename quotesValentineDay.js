@@ -3,52 +3,54 @@ const fpName = document.querySelector("#fpname");
 const spName = document.querySelector("#spname");
 
 const roseDay = [
-  `You are my forever Valentine,
-  The one who makes my heart shine.
-  Happy Valentine's Day, my love!`,
-  `You are the reason I believe in love,
-  You are my blessing from above.
-  Happy Valentine's Day, sweetheart!`,
-  `You are my heart, my soul, my everything,
-  With you, my life is forever spring.
-  Happy Valentine's Day, darling!`,
-  `तुम मेरे दिल की धड़कन हो,
-  तुम मेरी ज़िंदगी का सहारा हो।
-  हैप्पी वैलेंटाइन डे, मेरी जान!`,
-  `You are my today, tomorrow, and forever,
-  My love for you will never waver.
-  Happy Valentine's Day, sweetheart!`,
-  `You are my sunshine on cloudy days,
-  My guiding light in every way.
-  Happy Valentine's Day, my love!`,
-  `You are my dream come true,
-  My forever Valentine, only you.
-  Happy Valentine's Day, darling!`,
-  `तुम मेरे प्यार की पहचान हो,
-  तुम मेरी ज़िंदगी का अरमान हो।
-  हैप्पी वैलेंटाइन डे, मेरी जान!`,
-  `You are the melody in my heart,
-  The reason my world feels like art.
-  Happy Valentine's Day, sweetheart!`,
-  `You are my forever and always,
-  My love for you will never fade.
-  Happy Valentine's Day, my love!`,
-  `You are my happiness, my pride,
-  The one who’s always by my side.
-  Happy Valentine's Day, darling!`,
-  `You are my heart’s greatest treasure,
-  A love beyond any measure.
-  Happy Valentine's Day, sweetheart!`,
-  `तुम मेरे दिल की खुशी हो,
-  तुम मेरी ज़िंदगी की मंज़िल हो।
-  हैप्पी वैलेंटाइन डे, मेरी जान!`,
-  `You are my forever Valentine,
-  The one who makes my heart align.
-  Happy Valentine's Day, my love!`,
-  `You are my everything, my all,
-  The one who makes me stand tall.
-  Happy Valentine's Day, darling!`
+  `You’re the person I want to tell everything to —
+  about my bad day, my random thoughts, and my stupid jokes.
+  Loving you feels easy and real.`,
+
+  `It’s not just the big moments with you,
+  it’s the chai breaks, the late-night calls,
+  and the comfortable silence that mean the most to me.`,
+
+  `With you, love isn’t dramatic or perfect —
+  it’s patient, honest, and full of small efforts.
+  And I wouldn’t trade that for anything.`,
+
+  `तुम सिर्फ मेरा प्यार नहीं हो,
+  तुम वो सुकून हो जो हर दिन चाहिए होता है।
+  तुम्हारे साथ ज़िंदगी सच में आसान लगती है।`,
+
+  `I love how we can laugh in the middle of stress,
+  argue and still care,
+  and always find our way back to each other.`,
+
+  `You’ve seen me at my worst moods,
+  my overthinking phases,
+  and still chose to stay. That means everything.`,
+
+  `तुम मेरे साथ हो तो future डरावना नहीं लगता,
+  क्योंकि मुझे पता है हम साथ में handle कर लेंगे।`,
+
+  `It’s not about perfect dates or fancy surprises.
+  It’s about choosing each other,
+  again and again, every single day.`,
+
+  `I don’t just love you for who you are,
+  I love how I feel when I’m with you —
+  calm, understood, and safe.`,
+
+  `You’re the person I want beside me
+  when life is messy, confusing, and beautiful.
+  Not just today — always.`,
+
+  `I don’t need a fairy-tale love story.
+  I just need you — real, imperfect, and mine.
+  And honestly… I want this forever.`,
+
+  `I don’t know what the future looks like,
+  but I know I want you in it.
+  So tell me… will you stay with me and build this life together?`
 ];
+
 
 fetch('config.json')
   .then(response => response.json())
@@ -60,8 +62,10 @@ fetch('config.json')
     // Update Instagram profile link and name.
     const instagramProfileLink = document.getElementById('instagramProfileLink');
     const instagramProfileNameElement = document.getElementById('instagramProfileName');
-    instagramProfileLink.href = `https://instagram.com/${config.instagramUsername}`;
-    instagramProfileNameElement.textContent = config.instagramProfileName;
+    if(instagramProfileLink && instagramProfileNameElement){
+      instagramProfileLink.href = `https://instagram.com/${config.instagramUsername}`;
+      instagramProfileNameElement.textContent = config.instagramProfileName;
+    }
     
     const quotesNr = roseDay.length;
     for (let i = 0; i < quotesNr; i++) {

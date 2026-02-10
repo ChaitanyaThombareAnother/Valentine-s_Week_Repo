@@ -2,9 +2,9 @@
 Wave svg credits - https://codepen.io/goodkatz/pen/LYPGxQz
 */
 :root {
-  --dim-x: 80px;
-  --dim-y: 70px;
-  --cruve-height: 20px;
+  --dim-x: 95px;
+  --dim-y: 85px;
+  --cruve-height: 24px;
 }
 
 #myPath path {
@@ -14,18 +14,26 @@ Wave svg credits - https://codepen.io/goodkatz/pen/LYPGxQz
 /* Updated heart-wrap: using a pink drop-shadow */
 .heart-wrap {
   cursor: pointer;
-  perspective: 200px;
-  filter: drop-shadow(0px 10px 10px rgba(245, 194, 199, 0.5)); /* pink drop shadow */
+  perspective: 100px;
+  filter: drop-shadow(0px 12px 14px rgba(240, 10, 186, 0.6)); /* pink drop shadow */
   position: absolute;
-  bottom: 4.5rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 1;
+  top: 1.5rem;
+  right: 2rem;
+  left: 90%;
+  transform: none;
+  z-index: 999;
 }
+
+.heart,
+.tank,
+.curve {
+  pointer-events: auto;
+}
+
 
 /* Updated heart: using a pink radial gradient */
 .heart {
-  position: relative;
+  position: absolute;
   height: var(--dim-y);
   width: var(--dim-x);
   overflow: hidden;

@@ -30,7 +30,7 @@ body {
 }
 
 .main h2 {
-    color: var(--white);
+    color: rgb(255, 0, 102);
     letter-spacing: 2px;
     font-size: 45px;
     transform: rotate(-2deg);
@@ -84,9 +84,10 @@ body {
 #user-profile-text,
 #fpname,
 #spname {
-    font-family: 'Protest Revolution', sans-serif;
+    font-family: "Playwrite CU Guides", cursive;
     text-transform: uppercase;
     padding: 0.2rem 0;
+    color: rgb(245, 0, 0)
 }
 
 h3 {
@@ -212,7 +213,7 @@ h3 {
 
 lord-icon {
     border: 2px solid var(--secondary);
-    border-radius: 50%;
+    border-radius: 90%;
 }
 
 .quotes {

@@ -4,7 +4,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Bonheur Royale', cursive;
     text-decoration: none;
 }
 
@@ -15,6 +14,8 @@ body {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
 }
 
 :root {
@@ -38,14 +39,17 @@ body {
 }
 
 .main h2 {
-    color: #515235;
+    /* color: #515235; */
     letter-spacing: 10px;
     font-size: 50px;
     transform: rotate(-2deg);
-    border-bottom: 2px dotted  #515235;
+    /* border-bottom: 2px dotted  #515235; */
     border-radius: 1rem;
     padding: 0.5rem;
     margin-top: 2.5rem;
+    font-family: 'Bonheur Royale', cursive;
+    color: rgb(255, 10, 194);
+    border-bottom: 2px dotted #ffb3c6;
 }
 
 .container {
@@ -86,7 +90,7 @@ body {
 }
 
 .info {
-    color: white;
+    color: rgb(255, 3, 116);
     letter-spacing: 3px;
     text-align: justify;
 }
@@ -100,11 +104,11 @@ body {
 }
 
 lord-icon {
-    width: 120px;
-    height: 120px;
+    width: 110px;
+    height: 110px;
 }
 
-.copyright {
+/* .copyright {
     font-size: 1.5rem;
     color: var(--white);
     font-family: 'Protest';
@@ -112,7 +116,7 @@ lord-icon {
     border-bottom: 2px dotted var(--white);
     border-radius: 1rem;
     padding: 0.4rem;
-}
+} */
 
 @media only screen and (max-width: 400px) {
     .container {

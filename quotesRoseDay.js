@@ -3,34 +3,43 @@ const fpName = document.querySelector("#fpname");
 const spName = document.querySelector("#spname");
 
 const roseDay = [
-    `You are a Rose of My Dream,
-    You are a Rose of My Heart,
-    You are a Rose of My Smile,
-    You are a Rose of My Life...
-    HAPPY ROSE DAY!`,
-    `Roses know the language of love,
-    What we cannot speak, roses say.
-    Take this rose as a gesture of my love,
-    Wishing you a Happy Rose Day!`,
-    `This Rose Day, I pray to God that the thorns on your life's path be vanished and it is filled with the beautiful petals of love, blessings and friendship. Happy Rose Day, sweetheart!`,
-    `When I looked at the red roses and you, I found that you are the most beautiful creation of God. Happy Rose Day, my girlfriend!`,
-    `People are lucky who are blessed with true love in their life... I am one of them. Happy Rose Day, darling!`,
-    `बड़े ही नाजुक से पली हो तुम,
-    इसलिए तोह गुलाब की कली हो तुम
-    जिसे मिलने की बेकरारी सताए,
-    दिल में आने वाली खलबली हो तुम!!! रोज डे मुबारक हो`,
-    `There is no feeling for soothing and comforting than having the love of your life beside you.
-    I love you, sweetie. Happy Rose Day!`,
-    `Roses are timeless just like my love for you, sweetheart. Happy Rose Day, my GF!`,
-    `फूल खिलते रहे आपकी ज़िन्दगी की राहो में,
-    हंसी चमकती रहे आपकी निगाहों में
-    कदम कदम पर मिले खुशियाँ आपको,
-    दिल देता हैं यही दुआ बार बार आपको!`,
-    `Out of all the unique ways of expressing love, I choose a romantic bunch of red roses for you that speak of my deep love for you…With all the warm hugs and kisses, wishing you a vivacious Rose Day, love.`,
-    `You entered into my life with a fragrance of joy, You are just like a beautiful rose. Happy Rose Day!`,
-    `Sending you this beautiful bouquet of red roses to express my love to you that is deep like an ocean and vast as a sky. Happy Rose Day!`,
-    `Of all the attractive flowers on this planet, a rose is undoubtedly the most beautiful one. And, so are you, my girlfriend! Happy Rose Day!`
+  `You are the rose of my dreams,
+  The smile of my heart,
+  The reason of my happiness.
+  Happy Rose Day, my love!`,
+
+  `Roses speak the language of love,
+  What words sometimes fail to say.
+  Take this rose as a symbol of my heart.
+  Happy Rose Day!`,
+
+  `This Rose Day, I pray that your life
+  Is filled with love, happiness, and joy,
+  And every thorn turns into a beautiful petal.
+  Happy Rose Day, sweetheart!`,
+
+  `When I see red roses and then see you,
+  I realize beauty has a definition.
+  Happy Rose Day, my love!`,
+
+  `People are lucky to find true love,
+  And I’m the luckiest to have you.
+  Happy Rose Day, darling!`,
+
+  `Roses are timeless,
+  Just like my love for you.
+  Happy Rose Day, sweetheart!`,
+
+  `You entered my life like a rose,
+  Spreading fragrance, love, and happiness.
+  Happy Rose Day, my love!`,
+
+  `फूल खिलते रहें आपकी ज़िंदगी की राहों में,
+  खुशियाँ बसी रहें आपकी साँसों में।
+  गुलाब की तरह महकता रहे आपका हर पल,
+  हैप्पी रोज़ डे, मेरी जान!`
 ];
+
 
 // Fetch configuration from config.json to set names.
 fetch('config.json')
